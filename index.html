@@ -121,7 +121,7 @@ button { cursor: pointer; }
 /* ---------- Envelope ---------- */
 .intro {
   position: absolute;
-  top: 9%;
+  top: 11%;
   left: 0;
   right: 0;
   text-align: center;
@@ -129,17 +129,10 @@ button { cursor: pointer; }
   transition: opacity .45s ease;
 }
 
-.intro small {
-  letter-spacing: .34em;
-  text-transform: uppercase;
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--muted);
-}
-
 .intro h1 {
-  margin: 8px 0 0;
-  font: 400 clamp(34px, 11vw, 46px)/1.05 var(--script);
+  margin: 0;
+  font: 400 clamp(38px, 11.5vw, 52px)/1.12 var(--script);
+  padding: 4px 12px;
   color: var(--gold-lt);
 }
 
@@ -207,8 +200,8 @@ button { cursor: pointer; }
 }
 
 .env .insert span {
-  font: 400 32px/1 var(--script);
-  padding-top: 14px;
+  font: 400 32px/1.1 var(--script);
+  padding: 14px 10px 0;
   color: var(--gold-lt);
 }
 
@@ -1284,13 +1277,13 @@ body.card-open .card {
 <div class="tones" id="tones" role="group" aria-label="Black & Gold Tone"><span>Tone</span></div>
 
 <main class="scene">
-  <div class="intro"><small>You are invited</small><h1 id="introNames" class="shine-text">&nbsp;</h1></div>
+  <div class="intro"><h1 id="introNames" class="shine-text">Valima invitation</h1></div>
 
   <div class="stage-env">
     <div class="env-wrap" id="envWrap">
       <button class="env" id="env" aria-label="Open the invitation">
         <div class="back"></div>
-        <div class="insert"><span class="shine-text">Walima</span></div>
+        <div class="insert"><span class="shine-text">Valima invitation</span></div>
         <svg class="pocket" viewBox="0 0 100 68" preserveAspectRatio="none" aria-hidden="true">
           <defs>
             <linearGradient id="gL" x1="0" y1="0" x2="1" y2="0"><stop class="c1" offset="0"/><stop class="c2" offset="1"/></linearGradient>
@@ -1667,7 +1660,6 @@ try { savedTone = localStorage.getItem("walima-tone"); } catch (e) {}
 applyTone(savedTone && TONES[savedTone] ? savedTone : "obsidian");
 
 const G = INVITE.groom, B = INVITE.bride, V = INVITE.venue, D = new Date(INVITE.date);
-$("#introNames").textContent = G.name;
 $("#medallionText").textContent = INVITE.seal;
 document.querySelectorAll("#seal .mono").forEach(m => m.textContent = INVITE.seal);
 
