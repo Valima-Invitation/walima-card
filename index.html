@@ -372,7 +372,7 @@ body.card-open .card {
 .corner-orn.bl { bottom: 8px; left: 8px; transform: rotate(0deg); }
 .corner-orn.br { bottom: 8px; right: 8px; transform: scaleX(-1); }
 
-/* ---------- Side Floral Line (1 = Outer Edge, 2 = Inner Side) ---------- */
+/* ---------- Side Floral Line ---------- */
 .side-floral {
   position: absolute;
   top: 50%;
@@ -397,7 +397,7 @@ body.card-open .card {
   transform: translateY(-50%) scaleX(1);
 }
 
-/* ---------- Upper & Lower Side Line Flowers (Page 1 Marked Spots) ---------- */
+/* ---------- Upper & Lower Side Line Flowers (Page 1) ---------- */
 .line-stem {
   position: absolute;
   width: 112px;
@@ -446,7 +446,7 @@ body.card-open .card {
   gap: 8px;
 }
 
-/* ---------- Page 1 ---------- */
+/* ---------- Page 1: Welcome ---------- */
 .hero-content {
   position: relative;
   z-index: 3;
@@ -573,8 +573,6 @@ body.card-open .card {
   color: var(--gold-lt);
 }
 
-/* ---------- Page 2 ---------- */
-.std-head { margin-top: 76px; }
 .std-save {
   font-family: var(--caps);
   font-size: 12px;
@@ -583,253 +581,57 @@ body.card-open .card {
   color: var(--muted);
   margin: 0;
 }
-.std-title {
-  font-family: var(--script);
-  font-size: clamp(36px, 10.5vw, 46px);
-  line-height: 1.12;
-  padding: 4px 10px;
-  margin: 2px 0;
-}
-.std-join {
-  font-family: var(--caps);
-  font-size: 10.5px;
-  font-weight: 600;
-  letter-spacing: .22em;
-  color: var(--muted);
-  margin: 0;
-}
 
-.mini-grid {
+/* ---------- Page 2: Formal Invitation ---------- */
+.formal-wrap {
+  margin-top: 96px;
   width: 100%;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  margin: 6px 0;
-}
-
-.mini-box {
+  border-radius: 14px;
+  padding: 20px 15px;
+  background: var(--fluff-bg) 0 0 / 20px 20px, linear-gradient(180deg, rgba(39, 34, 44, 0.97), rgba(17, 15, 21, 0.96));
   border: 1.2px solid rgba(229, 178, 76, 0.78);
-  border-radius: 10px;
-  padding: 10px 6px;
-  min-height: 104px;
-  background:
-    var(--fluff-bg) 0 0 / 18px 18px,
-    linear-gradient(180deg, #27222d 0%, #17141c 55%, #0d0b0f 100%);
-  box-shadow:
-    0 8px 16px rgba(0, 0, 0, 0.54),
-    inset 0 1.5px 3px rgba(255, 244, 196, 0.3),
-    inset 0 -2px 4px rgba(0, 0, 0, 0.65);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  transition: transform .22s ease;
-}
-
-.mini-box:hover { transform: translateY(-2px); }
-
-.mini-badge {
-  padding: 4px 10px;
-  border-radius: 6px;
-  background: linear-gradient(180deg, #322c3b, #18151d);
-  border: 1px solid rgba(229, 178, 76, 0.72);
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 244, 196, 0.32);
-  font-family: var(--serif);
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--gold-lt);
-}
-
-.mini-revealed {
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-}
-
-.mini-box.open .mini-badge { display: none; }
-.mini-box.open .mini-revealed { display: flex; }
-
-.mini-role {
-  font-family: var(--caps);
-  font-size: 8.5px;
-  font-weight: 600;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.mini-val {
-  font-family: var(--serif);
-  font-size: 13.5px;
-  font-weight: 600;
-  line-height: 1.2;
-  color: var(--gold-lt);
-}
-
-.mini-sub {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 10.5px;
-  line-height: 1.2;
-  color: var(--muted);
-}
-
-.cd-wrap {
-  width: 100%;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.56), inset 0 1.5px 3px rgba(255, 244, 196, 0.28);
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 6px;
 }
 
-.cd-cap {
+.formal-name {
   font-family: var(--caps);
-  font-size: 9.5px;
+  font-size: 21px;
   font-weight: 600;
-  letter-spacing: .2em;
-  color: var(--muted);
-  margin: 0;
+  letter-spacing: .12em;
+  margin: 2px 0;
 }
 
-.cd-row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 7px;
-  width: 100%;
-}
-
-.cd-cell {
-  border: 1.1px solid rgba(229, 178, 76, 0.74);
-  border-radius: 9px;
-  padding: 8px 4px;
-  background: linear-gradient(180deg, #24202a, #121015);
-  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.46), inset 0 1.5px 2px rgba(255, 244, 196, 0.28);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-}
-
-.cd-cell b {
+.formal-parent {
   font-family: var(--caps);
-  font-size: 20px;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-
-.cd-cell small {
-  font-family: var(--sans);
-  font-size: 8.5px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: .18em;
-  text-transform: uppercase;
   color: var(--muted);
+  margin: 0;
 }
 
-.std-date-line {
-  font-family: var(--caps);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: .2em;
-  color: var(--gold-lt);
-  margin: 2px 0 0;
+.formal-amp {
+  font-family: var(--script);
+  font-size: 32px;
+  line-height: 1.12;
+  padding: 2px 8px;
+  margin: 2px 0;
 }
 
-/* ---------- Page 3 ---------- */
-.side-wrap {
-  margin-top: 84px;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-.side-panel {
-  width: 100%;
-  border-radius: 14px;
-  padding: 13px 14px;
-  background: var(--fluff-bg) 0 0 / 20px 20px, linear-gradient(180deg, rgba(38, 33, 43, 0.96), rgba(18, 15, 22, 0.95));
-  border: 1.2px solid rgba(229, 178, 76, 0.75);
-  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.56), inset 0 1.5px 3px rgba(255, 244, 196, 0.28);
-}
-
-.side-btns {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 7px;
-}
-
-.side-btn {
-  border: 1px solid rgba(229, 178, 76, 0.8);
-  border-radius: 999px;
-  padding: 7px 16px;
+.couple-kin {
   font-family: var(--serif);
+  font-style: italic;
   font-size: 14.5px;
-  font-weight: 600;
-  color: var(--gold-lt);
-  background: linear-gradient(180deg, #292430, #141218);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 244, 196, 0.26);
-}
-
-.side-btn.active {
-  color: #161108;
-  background: linear-gradient(135deg, #fff4c4, #e5b24c 55%, #b38126);
-}
-
-.both-sides-card {
-  width: 100%;
-  border-radius: 13px;
-  padding: 16px 15px;
-  background: var(--fluff-bg) 0 0 / 20px 20px, linear-gradient(180deg, rgba(39, 34, 44, 0.97), rgba(17, 15, 21, 0.96));
-  border: 1.2px solid rgba(229, 178, 76, 0.78);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.54), inset 0 1.5px 3px rgba(255, 244, 196, 0.28);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 7px;
-}
-
-.side-heading {
-  font-family: var(--caps);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: .22em;
-  color: var(--muted);
-  margin: 0;
-}
-
-.side-bismillah {
-  font-family: var(--caps);
-  font-size: 11.5px;
-  font-weight: 600;
-  letter-spacing: .16em;
-  margin: 0;
-}
-
-.side-invite-msg {
-  font-family: var(--serif);
-  font-size: 14px;
-  line-height: 1.46;
+  line-height: 1.4;
   color: var(--ink);
   margin: 0;
-  max-width: 36ch;
 }
 
-.side-meta {
-  font-family: var(--caps);
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: .15em;
-  color: var(--muted);
-  margin: 2px 0 0;
-}
-
-/* ---------- Page 4 ---------- */
+/* ---------- Page 3: The Venue ---------- */
 .venue-wrap {
   margin-top: 76px;
   width: 100%;
@@ -914,182 +716,40 @@ body.card-open .card {
 
 .link svg { width: 13px; height: 13px; }
 
-/* ---------- Page 5 ---------- */
-.formal-wrap {
-  margin-top: 96px;
-  width: 100%;
-  border-radius: 14px;
-  padding: 20px 15px;
-  background: var(--fluff-bg) 0 0 / 20px 20px, linear-gradient(180deg, rgba(39, 34, 44, 0.97), rgba(17, 15, 21, 0.96));
-  border: 1.2px solid rgba(229, 178, 76, 0.78);
-  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.56), inset 0 1.5px 3px rgba(255, 244, 196, 0.28);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-}
-
-.formal-name {
-  font-family: var(--caps);
-  font-size: 21px;
-  font-weight: 600;
-  letter-spacing: .12em;
-  margin: 2px 0;
-}
-
-.formal-parent {
-  font-family: var(--caps);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: .18em;
-  color: var(--muted);
-  margin: 0;
-}
-
-.formal-amp {
-  font-family: var(--script);
-  font-size: 32px;
-  line-height: 1.12;
-  padding: 2px 8px;
-  margin: 2px 0;
-}
-
-.couple-kin {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 14.5px;
-  line-height: 1.4;
-  color: var(--ink);
-  margin: 0;
-}
-
-/* ---------- Page 6: Contacts (2nd Last Page with Side Buttons) ---------- */
-.contacts-wrap {
-  margin-top: 84px;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-.contacts-script {
-  font-family: var(--script);
-  font-size: 40px;
-  line-height: 1.12;
-  padding: 4px 10px;
-  margin: 0;
-}
-
-.contact-btn-row {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-  flex-wrap: wrap;
-  width: 100%;
-}
-
-.contact-side-btn {
-  border: 1px solid rgba(229, 178, 76, 0.8);
-  border-radius: 999px;
-  padding: 8px 15px;
-  font-family: var(--serif);
-  font-size: 14.5px;
-  font-weight: 600;
-  color: var(--gold-lt);
-  background: linear-gradient(180deg, #292430, #141218);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 244, 196, 0.26);
-}
-
-.contact-side-btn.active {
-  color: #161108;
-  background: linear-gradient(135deg, #fff4c4, #e5b24c 55%, #b38126);
-}
-
-.contact-card {
-  width: 100%;
-  border-radius: 13px;
-  padding: 16px 15px;
-  background: var(--fluff-bg) 0 0 / 20px 20px, linear-gradient(180deg, rgba(39, 34, 44, 0.97), rgba(17, 15, 21, 0.96));
-  border: 1.2px solid rgba(229, 178, 76, 0.78);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.54), inset 0 1.5px 3px rgba(255, 244, 196, 0.28);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  min-height: 132px;
-  justify-content: center;
-}
-
-.contact-side-title {
-  font-family: var(--caps);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: .22em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin: 0 0 2px;
-}
-
-.contact-list {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-}
-
-.contact-line {
-  font-family: var(--serif);
-  font-size: 16px;
-  font-weight: 600;
-  letter-spacing: .04em;
-  color: var(--gold-lt);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 2px 6px;
-}
-
-.contact-line:hover {
-  color: var(--gold-shine);
-  text-decoration: underline;
-}
-
-/* ---------- Page 7: RSVP & Wishes ---------- */
+/* ---------- Page 4: RSVP & Embedded Contacts ---------- */
 .rsvp-wrap {
-  margin-top: 72px;
+  margin-top: 50px;
   width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 
 .rsvp-script {
   font-family: var(--script);
-  font-size: 38px;
-  line-height: 1.12;
-  padding: 4px 10px;
+  font-size: 34px;
+  line-height: 1.08;
+  padding: 2px 10px;
   margin: 0;
 }
 
 .rsvp-form {
   width: 100%;
-  border-radius: 13px;
-  padding: 11px 12px 9px;
+  border-radius: 12px;
+  padding: 9px 11px 8px;
   background: var(--fluff-bg) 0 0 / 20px 20px, linear-gradient(180deg, rgba(39, 34, 44, 0.97), rgba(17, 15, 21, 0.96));
   border: 1.2px solid rgba(229, 178, 76, 0.78);
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.54), inset 0 1.5px 3px rgba(255, 244, 196, 0.28);
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
   text-align: left;
 }
 
 .rsvp-form label {
   font-family: var(--caps);
-  font-size: 9px;
+  font-size: 8.5px;
   font-weight: 600;
   letter-spacing: .18em;
   color: var(--muted);
@@ -1100,8 +760,8 @@ body.card-open .card {
   width: 100%;
   border: 1px solid rgba(229, 178, 76, 0.56);
   border-radius: 7px;
-  padding: 5px 8px;
-  font-size: 12.5px;
+  padding: 4px 8px;
+  font-size: 12px;
   background: #121016;
   color: var(--gold-lt);
 }
@@ -1122,8 +782,8 @@ body.card-open .card {
 .att-pill {
   border: 1px solid rgba(229, 178, 76, 0.66);
   border-radius: 7px;
-  padding: 5px 6px;
-  font-size: 9.5px;
+  padding: 4px 6px;
+  font-size: 9px;
   font-weight: 600;
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -1139,11 +799,113 @@ body.card-open .card {
 }
 
 .rsvp-status {
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
   color: #8ee6b4;
   text-align: center;
-  min-height: 15px;
+  min-height: 12px;
+}
+
+.rsvp-extra-wa {
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.rsvp-extra-wa a {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gold-lt);
+  text-decoration: underline;
+}
+
+.contact-us-heading {
+  font-family: var(--caps);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 4px 0 2px;
+}
+
+.inline-contacts {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-btn-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  width: 100%;
+}
+
+.contact-side-btn {
+  border: 1px solid rgba(229, 178, 76, 0.8);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold-lt);
+  background: linear-gradient(180deg, #292430, #141218);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 244, 196, 0.26);
+}
+
+.contact-side-btn.active {
+  color: #161108;
+  background: linear-gradient(135deg, #fff4c4, #e5b24c 55%, #b38126);
+}
+
+.contact-card {
+  width: 100%;
+  border-radius: 11px;
+  padding: 9px 11px;
+  background: var(--fluff-bg) 0 0 / 20px 20px, linear-gradient(180deg, rgba(39, 34, 44, 0.97), rgba(17, 15, 21, 0.96));
+  border: 1.2px solid rgba(229, 178, 76, 0.78);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.54), inset 0 1.5px 3px rgba(255, 244, 196, 0.28);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.contact-side-title {
+  font-family: var(--caps);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.contact-line {
+  font-family: var(--serif);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  color: var(--gold-lt);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 1px 4px;
+}
+
+.contact-line:hover {
+  color: var(--gold-shine);
+  text-decoration: underline;
 }
 
 /* ---------- Bottom CTA + Continue Hint ---------- */
@@ -1239,8 +1001,8 @@ body.card-open .card {
   .mono-medallion span { font-size: 22px; }
   .side-floral { height: 340px; width: 82px; }
   .line-stem { width: 96px; height: 150px; }
-  .std-head, .venue-wrap, .rsvp-wrap { margin-top: 64px; }
-  .side-wrap, .contacts-wrap { margin-top: 68px; }
+  .venue-wrap { margin-top: 64px; }
+  .rsvp-wrap { margin-top: 44px; }
   .formal-wrap { margin-top: 76px; }
 }
 </style>
@@ -1318,7 +1080,7 @@ body.card-open .card {
 
   <article class="card" id="card" aria-live="polite">
 
-    <!-- PAGE 1 -->
+    <!-- PAGE 1: Welcome -->
     <section class="page fluffy-page" data-i="0">
       <img class="corner-orn tl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn tr" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
@@ -1347,7 +1109,7 @@ body.card-open .card {
         </div>
 
         <div class="inv-bottom">
-          <button class="mono-medallion" id="medallionBtn" type="button" aria-label="Open celebration page">
+          <button class="mono-medallion" id="medallionBtn" type="button" aria-label="Open formal invitation page">
             <span id="medallionText" class="shine-text">U&amp;M</span>
           </button>
           <button class="tap-reveal-btn emboss" id="revealBtn" type="button">
@@ -1357,7 +1119,7 @@ body.card-open .card {
       </div>
     </section>
 
-    <!-- PAGE 2 -->
+    <!-- PAGE 2: Formal Invitation -->
     <section class="page fluffy-page" data-i="1">
       <img class="corner-orn tl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn tr" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
@@ -1365,97 +1127,32 @@ body.card-open .card {
       <img class="corner-orn br" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <button class="prev" data-go="0" aria-label="Back">&#8249;</button>
       <div class="page-body">
-        <div class="std-head">
-          <p class="std-save emboss">SAVE THE DATE</p>
-          <h2 class="std-title shine-text">Our Walima Reception</h2>
-          <p class="std-join emboss">PLEASE JOIN US</p>
+        <div class="formal-wrap">
+          <p class="inv-arabic emboss" style="font-size:18px">بسم اللہ الرحمٰن الرحیم</p>
+          <p class="formal-parent emboss">TOGETHER WITH THEIR FAMILIES</p>
+          <p class="formal-parent emboss">WE REQUEST THE PLEASURE OF YOUR COMPANY AT THE WALIMA OF</p>
+          <h2 class="formal-name shine-text" id="fGroomName"></h2>
+          <p class="formal-parent emboss" id="fGroomSonOf"></p>
+          <div class="formal-amp shine-text">&amp;</div>
+          <h2 class="formal-name shine-text" id="fBrideName" style="font-size:19px"></h2>
+          <p class="formal-parent emboss" id="fBrideDaughterOf"></p>
+          <p class="formal-parent emboss" style="margin-top:6px" id="fVenueDate"></p>
+          <p class="couple-kin" style="margin-top:4px">It'll be delightful to have your company</p>
         </div>
-
-        <div class="mini-grid">
-          <button class="mini-box" id="boxGroom" type="button" aria-label="Reveal groom details">
-            <span class="mini-badge">Groom</span>
-            <div class="mini-revealed">
-              <span class="mini-role">Groom</span>
-              <span class="mini-val" id="mGroomVal"></span>
-              <span class="mini-sub" id="mGroomSub"></span>
-            </div>
-          </button>
-
-          <button class="mini-box" id="boxBride" type="button" aria-label="Reveal bride details">
-            <span class="mini-badge">Bride</span>
-            <div class="mini-revealed">
-              <span class="mini-role">Bride</span>
-              <span class="mini-val" id="mBrideVal"></span>
-              <span class="mini-sub" id="mBrideSub"></span>
-            </div>
-          </button>
-
-          <button class="mini-box" id="boxVenue" type="button" aria-label="Reveal venue details">
-            <span class="mini-badge">Venue</span>
-            <div class="mini-revealed">
-              <span class="mini-role">Venue</span>
-              <span class="mini-val" id="mVenueVal"></span>
-              <span class="mini-sub" id="mVenueSub"></span>
-            </div>
-          </button>
-        </div>
-
-        <div class="cd-wrap">
-          <p class="cd-cap emboss">COUNTDOWN TO OUR SPECIAL DAY</p>
-          <div class="cd-row" id="cd">
-            <div class="cd-cell"><b id="cdD" class="shine-text">0</b><small>Days</small></div>
-            <div class="cd-cell"><b id="cdH" class="shine-text">0</b><small>Hours</small></div>
-            <div class="cd-cell"><b id="cdM" class="shine-text">0</b><small>Mins</small></div>
-            <div class="cd-cell"><b id="cdS" class="shine-text">0</b><small>Secs</small></div>
-          </div>
-          <p class="std-date-line emboss" id="stdDateText"></p>
-        </div>
-
         <div class="cta-stack">
           <span class="cont-hint emboss">Continue</span>
-          <button class="gbtn" data-go="2">Choose Your Side &rarr;</button>
+          <button class="gbtn" data-go="2">Venue &amp; Timings &rarr;</button>
         </div>
       </div>
     </section>
 
-    <!-- PAGE 3 -->
+    <!-- PAGE 3: The Venue -->
     <section class="page fluffy-page" data-i="2">
       <img class="corner-orn tl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn tr" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn bl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn br" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <button class="prev" data-go="1" aria-label="Back">&#8249;</button>
-      <div class="page-body">
-        <div class="side-wrap">
-          <div class="side-panel">
-            <p class="std-save emboss" style="font-size:11.5px">CHOOSE YOUR SIDE</p>
-            <div class="side-btns">
-              <button class="side-btn active" id="btnGroomSide" type="button">Groom's Side</button>
-              <button class="side-btn" id="btnBrideSide" type="button">Bride's Side</button>
-            </div>
-          </div>
-
-          <div class="both-sides-card">
-            <p class="side-heading emboss" id="sideHeadingText">GROOM INVITATION</p>
-            <p class="side-bismillah shine-text">BISMILLAHIR RAHMANIR RAHEEM</p>
-            <p class="side-invite-msg emboss" id="sideInviteMsg"></p>
-            <p class="side-meta emboss" id="sideVenueTimeLine"></p>
-          </div>
-        </div>
-        <div class="cta-stack">
-          <span class="cont-hint emboss">Continue</span>
-          <button class="gbtn" data-go="3">Venue &amp; Timings &rarr;</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 4 -->
-    <section class="page fluffy-page" data-i="3">
-      <img class="corner-orn tl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn tr" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn bl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn br" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <button class="prev" data-go="2" aria-label="Back">&#8249;</button>
       <div class="page-body">
         <div class="venue-wrap">
           <p class="inv-arabic emboss" style="font-size:19px;margin:0">بسم اللہ الرحمٰن الرحیم</p>
@@ -1475,82 +1172,22 @@ body.card-open .card {
         </div>
         <div class="cta-stack">
           <span class="cont-hint emboss">Continue</span>
-          <button class="gbtn" data-go="4">Formal Invitation &rarr;</button>
+          <button class="gbtn" data-go="3">RSVP &amp; Wishes &rarr;</button>
         </div>
       </div>
     </section>
 
-    <!-- PAGE 5 -->
-    <section class="page fluffy-page" data-i="4">
+    <!-- PAGE 4: RSVP & Contacts -->
+    <section class="page fluffy-page" data-i="3">
       <img class="corner-orn tl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn tr" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn bl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
       <img class="corner-orn br" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <button class="prev" data-go="3" aria-label="Back">&#8249;</button>
-      <div class="page-body">
-        <div class="formal-wrap">
-          <p class="inv-arabic emboss" style="font-size:18px">بسم اللہ الرحمٰن الرحیم</p>
-          <p class="formal-parent emboss">TOGETHER WITH THEIR FAMILIES</p>
-          <p class="formal-parent emboss">WE REQUEST THE PLEASURE OF YOUR COMPANY AT THE WALIMA OF</p>
-          <h2 class="formal-name shine-text" id="fGroomName"></h2>
-          <p class="formal-parent emboss" id="fGroomSonOf"></p>
-          <div class="formal-amp shine-text">&amp;</div>
-          <h2 class="formal-name shine-text" id="fBrideName" style="font-size:19px"></h2>
-          <p class="formal-parent emboss" id="fBrideDaughterOf"></p>
-          <p class="formal-parent emboss" style="margin-top:6px" id="fVenueDate"></p>
-          <p class="couple-kin" style="margin-top:4px">It'll be delightful to have your company</p>
-        </div>
-        <div class="cta-stack">
-          <span class="cont-hint emboss">Continue</span>
-          <button class="gbtn" data-go="5">Contact Numbers &rarr;</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 6: 2nd Last Page — Contacts with Side Buttons -->
-    <section class="page fluffy-page" data-i="5">
-      <img class="corner-orn tl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn tr" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn bl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn br" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <button class="prev" data-go="4" aria-label="Back">&#8249;</button>
-      <div class="page-body">
-        <div class="contacts-wrap">
-          <h2 class="contacts-script shine-text">Contacts</h2>
-
-          <div class="contact-btn-row">
-            <button class="contact-side-btn active" id="btnContactGroom" type="button">Groom Side Contact</button>
-            <button class="contact-side-btn" id="btnContactBride" type="button">Bride Side Contact</button>
-          </div>
-
-          <div class="contact-card">
-            <p class="contact-side-title emboss" id="contactCardTitle">Groom side contacts</p>
-            <div class="contact-list" id="contactListBox">
-              <a class="contact-line emboss" href="tel:03433219123">UZAIR AHMED: 0343-3219123</a>
-              <a class="contact-line emboss" href="tel:03060700023">ZAFER AHMED: 0306-0700023</a>
-              <a class="contact-line emboss" href="tel:03066274504">NAVEED AHMED: 0306-6274504</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="cta-stack">
-          <span class="cont-hint emboss">Continue</span>
-          <button class="gbtn" data-go="6">RSVP &amp; Wishes &rarr;</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 7: Last Page — RSVP & Wishes -->
-    <section class="page fluffy-page" data-i="6">
-      <img class="corner-orn tl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn tr" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn bl" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <img class="corner-orn br" src="gold-corner-ornament.jpg" alt="" aria-hidden="true">
-      <button class="prev" data-go="5" aria-label="Back">&#8249;</button>
+      <button class="prev" data-go="2" aria-label="Back">&#8249;</button>
       <div class="page-body">
         <div class="rsvp-wrap">
           <h2 class="rsvp-script shine-text">RSVP</h2>
-          <p class="formal-parent emboss" style="font-size:10px">Kindly Respond</p>
+          <p class="formal-parent emboss" style="font-size:9.5px">Kindly Respond</p>
 
           <form class="rsvp-form" id="rsvpForm">
             <div>
@@ -1582,10 +1219,30 @@ body.card-open .card {
               <textarea id="rWish" rows="2" placeholder="Share your warm wishes..."></textarea>
             </div>
 
-            <button class="gbtn" type="submit" style="width:100%;margin-top:2px">Send RSVP via WhatsApp</button>
+            <button class="gbtn" type="submit" style="width:100%;margin-top:2px;padding:8px 18px;font-size:11px">Send RSVP via WhatsApp</button>
             <div class="rsvp-status" id="rsvpStatus"></div>
+            <div class="rsvp-extra-wa" id="rsvpExtraWa"></div>
+
+            <h3 class="contact-us-heading shine-text">Contact Us</h3>
+
+            <div class="inline-contacts">
+              <div class="contact-btn-row">
+                <button class="contact-side-btn active" id="btnContactGroom" type="button">Groom Side Contact</button>
+                <button class="contact-side-btn" id="btnContactBride" type="button">Bride Side Contact</button>
+              </div>
+
+              <div class="contact-card">
+                <p class="contact-side-title emboss" id="contactCardTitle">Groom side contacts</p>
+                <div class="contact-list" id="contactListBox">
+                  <a class="contact-line emboss" href="tel:03433219123">UZAIR AHMED: 0343-3219123</a>
+                  <a class="contact-line emboss" href="tel:03060700023">ZAFER AHMED: 0306-0700023</a>
+                  <a class="contact-line emboss" href="tel:03066274504">NAVEED AHMED: 0306-6274504</a>
+                </div>
+              </div>
+            </div>
           </form>
         </div>
+
         <div class="cta-stack">
           <span class="cont-hint emboss">Continue</span>
           <button class="gbtn quiet" id="again" type="button">Watch Again &rarr;</button>
@@ -1594,7 +1251,7 @@ body.card-open .card {
     </section>
 
     <div class="dots" id="dots">
-      <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i>
     </div>
   </article>
 </main>
@@ -1614,17 +1271,7 @@ const INVITE = {
     mapUrl: "https://www.google.com/maps/search/?api=1&query=24.907336325244,67.11821151185",
     photo: "banquet.jpg"
   },
-  sides: {
-    groom: {
-      heading: "GROOM INVITATION",
-      text: "With the blessings of Almighty Allah, <strong>Mr. &amp; Mrs. Iftikhar Hussain</strong> cordially request the honour of your gracious presence at the Walima Reception of their beloved son, <strong>Uzair Ahmed</strong>. Your presence, love, and heartfelt prayers will make this joyous occasion even more special and memorable. We would be delighted to share this beautiful celebration with you and your family."
-    },
-    bride: {
-      heading: "BRIDE INVITATION",
-      text: "With the blessings of Almighty Allah, <strong>Mr. &amp; Mrs. Irfan Ilyas</strong> cordially invite you to grace the joyous occasion of the Walima Reception celebrating the marriage of their beloved daughter with <strong>Uzair Ahmed</strong>. Your gracious presence and heartfelt prayers will be a source of immense happiness and honour for the family. We look forward to welcoming you and sharing this memorable celebration with you."
-    }
-  },
-  rsvpWhatsapp: "923433219123"
+  rsvpWhatsappNumbers: ["923433219123", "923062203759"]
 };
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -1659,16 +1306,9 @@ let savedTone = null;
 try { savedTone = localStorage.getItem("walima-tone"); } catch (e) {}
 applyTone(savedTone && TONES[savedTone] ? savedTone : "obsidian");
 
-const G = INVITE.groom, B = INVITE.bride, V = INVITE.venue, D = new Date(INVITE.date);
+const G = INVITE.groom, B = INVITE.bride, V = INVITE.venue;
 $("#medallionText").textContent = INVITE.seal;
 document.querySelectorAll("#seal .mono").forEach(m => m.textContent = INVITE.seal);
-
-$("#mGroomVal").textContent = G.name;
-$("#mGroomSub").textContent = G.family;
-$("#mBrideVal").textContent = B.name;
-$("#mBrideSub").textContent = B.family;
-$("#mVenueVal").textContent = V.name;
-$("#mVenueSub").textContent = V.area;
 
 $("#vName").textContent = V.name;
 $("#vAddr").innerHTML = V.address.map(l => `<div>${l}</div>`).join("");
@@ -1679,23 +1319,9 @@ const fmt = o => fmtOf(INVITE.date, o);
 const tm = iso => fmtOf(iso, { hour: "numeric", minute: "2-digit", hour12: true }).toUpperCase();
 
 const fullDateStr = fmt({ weekday: "long", day: "numeric", month: "long", year: "numeric" });
-$("#stdDateText").textContent = fullDateStr.toUpperCase();
 $("#vDate").textContent = fullDateStr;
 $("#vGather").textContent = "Gathering " + tm(INVITE.gatherTime);
 $("#vDinner").textContent = "Dinner " + tm(INVITE.dinnerTime);
-
-function setSide(which) {
-  const isBride = which === "bride";
-  const sideData = isBride ? INVITE.sides.bride : INVITE.sides.groom;
-  $("#btnGroomSide").classList.toggle("active", !isBride);
-  $("#btnBrideSide").classList.toggle("active", isBride);
-  $("#sideHeadingText").textContent = sideData.heading;
-  $("#sideInviteMsg").innerHTML = sideData.text;
-}
-
-setSide("groom");
-$("#btnGroomSide").addEventListener("click", () => setSide("groom"));
-$("#btnBrideSide").addEventListener("click", () => setSide("bride"));
 
 function setContactSide(which) {
   const isBride = which === "bride";
@@ -1721,7 +1347,6 @@ setContactSide("groom");
 $("#btnContactGroom").addEventListener("click", () => setContactSide("groom"));
 $("#btnContactBride").addEventListener("click", () => setContactSide("bride"));
 
-$("#sideVenueTimeLine").textContent = `${fullDateStr.toUpperCase()} • ${tm(INVITE.gatherTime)} • ${V.name.toUpperCase()}`;
 $("#fGroomName").textContent = G.name;
 $("#fGroomSonOf").textContent = G.family;
 $("#fBrideName").textContent = B.name;
@@ -1734,26 +1359,7 @@ $("#vCal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&t
   "&location=" + encodeURIComponent(V.name + ", " + V.address.join(", ")) +
   "&details=" + encodeURIComponent("Gathering " + tm(INVITE.gatherTime) + ", Dinner " + tm(INVITE.dinnerTime));
 
-function tick() {
-  let ms = D - Date.now();
-  const box = $("#cd");
-  if (ms <= 0) { box.style.display = "none"; return; }
-  const d = Math.floor(ms / 864e5); ms %= 864e5;
-  const h = Math.floor(ms / 36e5); ms %= 36e5;
-  const m = Math.floor(ms / 6e4), s = Math.floor(ms % 6e4 / 1e3);
-  $("#cdD").textContent = d;
-  $("#cdH").textContent = String(h).padStart(2, "0");
-  $("#cdM").textContent = String(m).padStart(2, "0");
-  $("#cdS").textContent = String(s).padStart(2, "0");
-}
-tick();
-setInterval(tick, 1000);
-
 $("#venuePhotoBox").innerHTML = `<img src="${V.photo}" alt="${V.name}" loading="lazy" onerror="this.style.display='none'">`;
-
-["#boxGroom", "#boxBride", "#boxVenue"].forEach(sel => {
-  $(sel).addEventListener("click", () => $(sel).classList.toggle("open"));
-});
 
 let attending = "Joyfully Accept";
 $("#attYes").addEventListener("click", () => {
@@ -1775,8 +1381,17 @@ $("#rsvpForm").addEventListener("submit", e => {
   const w = $("#rWish").value.trim();
   if (!nm) return;
   const msg = `Walima RSVP — ${G.name} (${fullDateStr})\nName: ${nm}\nPhone: ${ph || "-"}\nStatus: ${attending}\nGuests: ${gs}\nWishes: ${w || "-"}`;
-  $("#rsvpStatus").textContent = "Opening WhatsApp with your RSVP...";
-  window.open(`https://wa.me/${INVITE.rsvpWhatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  const encodedMsg = encodeURIComponent(msg);
+  const uzairUrl = `https://wa.me/${INVITE.rsvpWhatsappNumbers[0]}?text=${encodedMsg}`;
+  const ghufranUrl = `https://wa.me/${INVITE.rsvpWhatsappNumbers[1]}?text=${encodedMsg}`;
+
+  $("#rsvpStatus").textContent = "Opening WhatsApp for Uzair Ahmed & Ghufran Ahmed...";
+  $("#rsvpExtraWa").innerHTML = `<a href="${ghufranUrl}" target="_blank" rel="noopener">Send to Ghufran Ahmed (0306-2203759)</a>`;
+
+  window.open(uzairUrl, "_blank", "noopener");
+  setTimeout(() => {
+    window.open(ghufranUrl, "_blank", "noopener");
+  }, 450);
 });
 
 const bgm = $("#bgm"), snd = $("#snd");
@@ -1837,8 +1452,8 @@ document.addEventListener("click", e => {
 });
 
 $("#again").onclick = () => {
-  ["#boxGroom", "#boxBride", "#boxVenue"].forEach(s => $(s).classList.remove("open"));
   $("#rsvpStatus").textContent = "";
+  $("#rsvpExtraWa").innerHTML = "";
   go(0);
 };
 
